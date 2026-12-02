@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "2026-12-02T15-29-24.258656_01-00",
+  "checked_at": "2026-12-02T15:29:24.258656+01:00",
+  "source_sha256": "38db0f361ceea7eb3bfad6fd84c7184526f396057500e94893a1ef1efb050fa5",
+  "source": {
+    "provider": "European Central Bank",
+    "series_key": "EXR.D.USD.EUR.SP00.A",
+    "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A"
+  },
+  "contract_status": "pass",
+  "review_status": "clear",
+  "observation_count": 386,
+  "latest_observation": "2026-12-01",
+  "delta": {
+    "added": [
+      "2026-12-01"
+    ],
+    "changed": [],
+    "removed": [
+      "2025-05-30"
+    ]
+  }
+}
