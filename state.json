@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-09T03:44:14.839982+01:00",
-  "source_sha256": "a0cb940463d2f7ceae57620a4b76a250164b046f51e94a7995ac172243dc579b",
+  "updated_at": "2026-12-10T07:57:02.578633+01:00",
+  "source_sha256": "ddb8a6c99e30c05de9ecad1cf43ce00d9b605af11f8fa8ee435601f487055317",
   "observations": {
     "2025-06-09": {
       "value": "1.141",
@@ -2700,6 +2700,13 @@
     },
     "2026-12-08": {
       "value": "1.0846",
+      "obs_status": "A",
+      "obs_conf": "F",
+      "obs_pre_break": "",
+      "breaks": ""
+    },
+    "2026-12-09": {
+      "value": "1.088",
       "obs_status": "A",
       "obs_conf": "F",
       "obs_pre_break": "",
