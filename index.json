@@ -1733,8 +1733,26 @@
         "changed": [],
         "removed": []
       }
+    },
+    {
+      "run_id": "2026-12-12T09-50-01.468511_01-00",
+      "checked_at": "2026-12-12T09:50:01.468511+01:00",
+      "source_sha256": "6693f2f2fb341a6b4ce87058ec723b927f0cd9071f2caa76b39d9cfb0905c02d",
+      "contract_status": "pass",
+      "review_status": "clear",
+      "observation_count": 388,
+      "latest_observation": "2026-12-11",
+      "delta": {
+        "added": [
+          "2026-12-11"
+        ],
+        "changed": [],
+        "removed": [
+          "2025-06-09"
+        ]
+      }
     }
   ],
-  "run_count": 76,
-  "prospective_run_count": 76
+  "run_count": 77,
+  "prospective_run_count": 77
 }
