@@ -1771,8 +1771,26 @@
           "2025-06-12"
         ]
       }
+    },
+    {
+      "run_id": "2026-12-16T09-05-23.625246_01-00",
+      "checked_at": "2026-12-16T09:05:23.625246+01:00",
+      "source_sha256": "f74d8a6de3739faed419606c55e3f3986ab2af50054ebf792f9165f2e94de0ca",
+      "contract_status": "pass",
+      "review_status": "clear",
+      "observation_count": 386,
+      "latest_observation": "2026-12-15",
+      "delta": {
+        "added": [
+          "2026-12-15"
+        ],
+        "changed": [],
+        "removed": [
+          "2025-06-13"
+        ]
+      }
     }
   ],
-  "run_count": 78,
-  "prospective_run_count": 78
+  "run_count": 79,
+  "prospective_run_count": 79
 }
