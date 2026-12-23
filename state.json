@@ -1,15 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-22T00:38:50.882522+01:00",
-  "source_sha256": "b6e132d807a6113ede25f3f72cc492b2cc7d71a5e80770093b51fd14db38148d",
+  "updated_at": "2026-12-23T22:59:00.689125+01:00",
+  "source_sha256": "e24a8038c894dfdb236f1cdec24b3e7965b17601bd407dc681e413445b20f561",
   "observations": {
-    "2025-06-20": {
-      "value": "1.1515",
-      "obs_status": "A",
-      "obs_conf": "F",
-      "obs_pre_break": "",
-      "breaks": ""
-    },
     "2025-06-23": {
       "value": "1.1472",
       "obs_status": "A",
@@ -2700,6 +2693,20 @@
     },
     "2026-12-21": {
       "value": "1.0707",
+      "obs_status": "A",
+      "obs_conf": "F",
+      "obs_pre_break": "",
+      "breaks": ""
+    },
+    "2026-12-22": {
+      "value": "1.069",
+      "obs_status": "A",
+      "obs_conf": "F",
+      "obs_pre_break": "",
+      "breaks": ""
+    },
+    "2026-12-23": {
+      "value": "1.0678",
       "obs_status": "A",
       "obs_conf": "F",
       "obs_pre_break": "",
